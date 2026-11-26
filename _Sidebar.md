@@ -9,6 +9,8 @@
 - [[Gods and Faiths]]
 - [[Magic]]
 - [[Heroes and Villains]]
+- [[Tales and Campaigns]]
+- [[Chronology]]
 - [[Bestiary and Artifacts]]
 - [[Sources]]
 - [[Lore in the Game]]
