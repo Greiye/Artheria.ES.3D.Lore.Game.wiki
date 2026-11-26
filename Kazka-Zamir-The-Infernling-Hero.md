@@ -14,6 +14,9 @@ Other notable events in Kazka’s life is when he took down the **Sea Serpent** 
 
 Childhood: The son of a famous warlock known as Kavik Zamir. He grew up in Aralon, a quiet town his father had decided to retire in after his decorated career in adventuring. His father’s fortune and fame came from his amazing feats as a powerful warlock. He retired soon after the death of his team and settled down. After Kazka was born he aimed to help him become the next greatest warlock. His childhood was far from rough, but his father, unfortunately passed away after introducing him to his patron. This is when Kazka learned the true cost of his father’s quest for power.
 
+![The Zamir Estate, Aralon](https://raw.githubusercontent.com/Greiye/Artheria-Lore-Repo-2027/main/images/aralon/aralon-zamir-estate-3200x1800.webp)
+
+
 When his father was young he had made a contract with his patron that he would exchange power for pain and suffering to those around him. Although he was a great adventurer with great intentions he was unaware of how this pain and suffering would manifest. His quest for fame and fortune had blinded him from all the pain and suffering he had inadvertently caused. Like, the death of his team.
 
 Former Teammates were Gruum, the Half-Orc Fighter, Fumir the Sorceress, and Jerry the Halfling Rogue Bomber.

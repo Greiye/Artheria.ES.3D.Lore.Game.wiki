@@ -2,6 +2,8 @@
 
 *Part of [[Gods and Faiths]] · from* Tales of Artheria
 
+![Father Padre's Chapel of the First, Aralon](https://raw.githubusercontent.com/Greiye/Artheria-Lore-Repo-2027/main/images/aralon/aralon-chapel-first-3200x1800.webp)
+
 9 Parts  
 Origin of the First  
 The Church of the First is a religion that can be traced to when humans were cast out from Elven society. It is believed that from a pantheon of Gods, there was **Ein,** the first. He was a winged creature that broke away from the corruption of his brothers and sisters. There was involvement of the Godsbath, thorns, wings and rings of protection. Gods of this pantheon must travel in pairs.

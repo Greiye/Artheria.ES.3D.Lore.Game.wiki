@@ -22,6 +22,9 @@ The two break out. They watch Konnor take another life, the life of *Saint Micha
 Kori takes St Michael’s Necklace, the sign of the Church of the First. They follow Konnor to Aralon. A Salt Flats town.  
 They grab food at the Nackle.(NaCl). Known for its deserts (Amethyst Peak Lava cake, Ranlean Rhambutan).
 
+![The Nackle, a bakery in Aralon](https://raw.githubusercontent.com/Greiye/Artheria-Lore-Repo-2027/main/images/aralon/aralon-nackle-3200x1800.webp)
+
+
 They stop a group, members of the church of the first. They accuse the two of killing St. Rafael. Kori charms the man, known to be St. Rafael.
 
 They go to the forest, where a fungus called Dhampicillin grows. There, the magic is too much for Kori. She fights Raq. Right when Raq is about to deal the final blow, St. Rafael flies in on wings.

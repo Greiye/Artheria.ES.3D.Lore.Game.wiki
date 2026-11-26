@@ -20,4 +20,7 @@ Kavik handed his patron connection to his six-year-old son, **Kazka**, believing
 
 Kazka at 38 is a cranky paladin of Petrichor who soaks at the **Aralon Hot Springs** and keeps a daily memento mori. **Fumir** left his side, partly tired of that inconsistent life; she later returned as a diplomat for another Infernling group, and had become a symbol of hope because of the deaths she saw while with Kazka. Some say she has something to do with the Azul Empire.
 
+![The Aralon Hot Springs](https://raw.githubusercontent.com/Greiye/Artheria-Lore-Repo-2027/main/images/aralon/aralon-hot-springs-3200x1800.webp)
+
+
 **Candor Nockcrest** is a half-elven rogue of noble birth, familiar with the elves and their history since he is half one.
