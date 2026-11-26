@@ -34,3 +34,6 @@ Mercury Industrial Zone
 Mercury used to make Lamps, Medical Supplies, Dental Supplies, Telescopes, Explosive, Vaccines, and Tattoo Inks, Cosmetics and Eye Care Tools.  
 Sports Facility  
 Dragonchess Team. Always losing to Amethyst Peak Athletes in Wrestling.
+
+
+**In fiction:** [[Variegated]] is set at Ranlean's Meridian Institute.

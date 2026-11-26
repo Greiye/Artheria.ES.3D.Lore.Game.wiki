@@ -78,3 +78,6 @@ Kori and Raq lose the case
 He is free to continue his research.  
 Kori is helpless to the system.   
 She and Raq walk out.
+
+
+**Before the Rot Wizard:** how Aldos Podrigo became Dr. Podrigo is told in [[Variegated]].

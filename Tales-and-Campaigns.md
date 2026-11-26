@@ -18,6 +18,7 @@ The complete text from *Tales of Artheria*.
 - [[Kazka Raq Session 2|Kazka-Raq-Session-2]]
 - [[The Caerne's March|The-Caernes-March]]
 - [[The Caerne's March, Act 1 (novel)|The-Caernes-March-Act-1]]
+- [[Variegated (novel: the making of Dr. Podrigo)|Variegated]]
 - [[Kavik's Band|Kaviks-Band]]
 - [[The Shrine of the First (A Twoshot)|The-Shrine-of-the-First-A-Twoshot]]
 - [[Manascrap: A Far Future|Manascrap-A-Far-Future]]
